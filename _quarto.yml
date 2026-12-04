@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  # Files that no page links to are not copied to the site unless listed here.
+  resources:
+    - filespubs/Bessudnov_emigration_ru.pdf
 
 website:
   title: "Alexey Bessudnov"
