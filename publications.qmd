@@ -12,7 +12,7 @@ title: "Publications"
 ### The Russo-Ukrainian war
 
 * Bessudnov, A. (2026). "Estimating the size and selectivity of emigration from Russia in 2022–2023". SocArXiv. November 28.
-[`[Preprint]`](https://doi.org/10.31235/osf.io/yvjf6_v1) [`[По-русски]`](filespubs/Bessudnov_emigration_ru.pdf)
+[`[Working paper]`](https://doi.org/10.31235/osf.io/yvjf6_v1) [`[По-русски]`](filespubs/Bessudnov_emigration_ru.pdf)
 * Kobak, D., A.Bessudnov, A.Ershov, T.Mikhailova, and A.Raksha. (2025). "War fatalities in Russia in 2022–2023 estimated via excess male mortality". Demography 62 (2): 335-347.
 [`[Open access]`](https://doi.org/10.1215/00703370-11862998)
 * Bessudnov, A. (2023). "Ethnic and regional inequalities in Russian military fatalities in Ukraine: Preliminary findings from crowdsourced data". Demographic Research 48 (31): 883-898.
