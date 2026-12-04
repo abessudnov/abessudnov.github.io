@@ -19,6 +19,11 @@ All course materials are available on [ELE](http://ele.exeter.ac.uk/).
 
 * LLM for computational social science research. Short course at the [AI & Methods in Computational Communication (AIM-CC 2026)](https://sociologylab.kz/aim-cc26) research school, Astana, 8-16 August 2026.
 
+## University of Chinese Academy of Social Sciences (2023)
+
+* Lecture series on computational social science, Beijing, 29 October - 3 November 2023.
+	+ Topics: machine learning in the social sciences, online surveys and experiments, digital trace data, computational social science, administrative data as big data
+
 ## National Research University Higher School of Economics (2011-14)
 
 * Regression Analysis [2012] [`[Course outline]`](filesteaching/regsyll.pdf)
