@@ -4,13 +4,15 @@ title: "Publications"
 
 ### Computational social science
 
-* Bessudnov, A. (2026). "Researching Russia with digital trace data". Communist and Post-Communist Studies.
+* Bessudnov, A. (2026). "Researching Russia with digital trace data". Communist and Post-Communist Studies 59 (3): 87-105.
 [`[Source]`](https://doi.org/10.1525/cpcs.2025.2683182) [`[pdf]`](filespubs/CPCS_Bessudnov_author_accepted.pdf)
 * Bessudnov, A. et al. (2023). "Predicting perceived ethnicity with data on personal names in Russia". Journal of Computational Social Science 6: 589-608.
 [`[Open access]`](https://doi.org/10.1007/s42001-023-00205-y)
 
 ### The Russo-Ukrainian war
 
+* Bessudnov, A. (2026). "Estimating the size and selectivity of emigration from Russia in 2022–2023". SocArXiv. November 28.
+[`[Preprint]`](https://doi.org/10.31235/osf.io/yvjf6_v1) [`[Russian translation]`](filespubs/Bessudnov_emigration_ru.pdf)
 * Kobak, D., A.Bessudnov, A.Ershov, T.Mikhailova, and A.Raksha. (2025). "War fatalities in Russia in 2022–2023 estimated via excess male mortality". Demography 62 (2): 335-347.
 [`[Open access]`](https://doi.org/10.1215/00703370-11862998)
 * Bessudnov, A. (2023). "Ethnic and regional inequalities in Russian military fatalities in Ukraine: Preliminary findings from crowdsourced data". Demographic Research 48 (31): 883-898.
@@ -51,6 +53,7 @@ title: "Publications"
 
 ### На русском языке
 
+* Бессуднов А.Р. (2026). "Оценка численности и селективности эмиграции из России в 2022–2023 годах". Автоматический перевод препринта SocArXiv. [`[Источник]`](https://doi.org/10.31235/osf.io/yvjf6_v1) [`[pdf]`](filespubs/Bessudnov_emigration_ru.pdf)
 * Арутюнова Е., А.Бессуднов, О.Вендина, Д.Верховцев, М.Каменских. (2024). "Обмен мнениями по поводу статьи Е. Варшавера "Что именно исследуется, когда исследуется этничность? Дескриптивная модель для конструктивистских исследований этничности в контексте когнитивного поворота"". Социологическое Обозрение [Russian Sociological Review] 23 (3): 127-145. [`[Источник]`](https://sociologica.hse.ru/data/2024/10/02/1884793616/SocOboz%202024-3-127-145.pdf) [`[pdf]`](filespubs/SocOboz_2024-3-127-145.pdf)
 * Бессуднов А.Р., Куракин Д.Ю., Малик В.М. (2017). "Как возник и что скрывает миф о всеобщем высшем образовании". Вопросы образования 3: 83-109. [`[Источник]`](https://vo.hse.ru/2017--3/210394670.html) [`[pdf]`](filespubs/vo2017rus.pdf)
 * Бессуднов А.Р., Малик В.М. (2016). "Социально-экономическое и гендерное неравенство при выборе образовательной траектории после окончания 9-го класса средней школы". Вопросы образования 1: 135-167. [`[Источник]`](https://vo.hse.ru/2016--1/178801763.html) [`[pdf]`](filespubs/vo2016rus.pdf)
