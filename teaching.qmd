@@ -6,13 +6,18 @@ title: "Teaching"
 
 All course materials are available on [ELE](http://ele.exeter.ac.uk/).
 
-* Research Methods in the Social Sciences (SOCM019). [2024 - ] [`[Course outline 2025-26]`](filesteaching/SOCM019_module_outline_2025_26.pdf)
-* Social Analysis (SOC1001). [2024-26] [`[Course outline 2025-26]`](filesteaching/SOC1001_Social Analysis_2025_26.pdf)
+* Research Methods in the Social Sciences (SOCM019). [2024 - ] [`[Course outline 2026-27]`](filesteaching/SOCM019_module_outline_2026_27.pdf)
+* Knowing the Social World (SPA2000). [2026 - ]
+* Social Analysis (SOC1001). [2024 - ] [`[Course outline 2026-27]`](filesteaching/SOC1001_Social_Analysis_2026_27.pdf)
 * Social Problems (SSI1004). [2023-24] [`[Course outline 2023]`](filesteaching/SSI1004_handbook.pdf)
 * Immigration in Western Societies (SSI2006/3002). [2014-22] [`[Course outline 2022]`](filesteaching/ImmigrationHandbook2022.pdf)
 * Data Analysis in Social Science 3 (SSI2007/3003). [2016-24] [`[Github repository 2024]`](https://github.com/abessudnov/datan3_2024)
 * Introduction to Social Data (POL1008 SOC1004). [2014-16]. [`[Course outline 2016]`](filesteaching/soc1004outline.pdf)
 * Introduction to Quantitative Research (SOC2019). [2014-15]. [`[Course outline 2015]`](filesteaching/soc2019outline.pdf)
+
+## Kazakhstan Sociology Lab and Nazarbayev University (2026)
+
+* LLM for computational social science research. Short course at the [AI & Methods in Computational Communication (AIM-CC 2026)](https://sociologylab.kz/aim-cc26) research school, Astana, 8-16 August 2026.
 
 ## National Research University Higher School of Economics (2011-14)
 
