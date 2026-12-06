@@ -34,7 +34,7 @@ Bessudnov, A. (2026). "Researching Russia with digital trace data". Communist an
 
 **3. Russian military fatalities in Ukraine.**
 
-We used official Russian mortality statistics to estimate, via excess male mortality, Russian fatalities in the Russo-Ukrainian war in 2022-23. Our estimate was about 60,000; updated figures published in 2026 show a much larger number.
+The paper used official Russian mortality statistics to estimate, via excess male mortality, Russian fatalities in the Russo-Ukrainian war in 2022-23. The estimate was about 60,000; updated figures published in 2026 show a much larger number.
 
 D.Kobak, A.Bessudnov, A.Ershov, T.Mikhailova, and A.Raksha. (2025). "War fatalities in Russia in 2022–2023 estimated via excess male mortality". Demography 62 (2): 335-347. [`[Open access]`](https://doi.org/10.1215/00703370-11862998)
 
