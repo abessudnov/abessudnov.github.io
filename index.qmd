@@ -22,7 +22,7 @@ Recently completed papers:
 
 **1. Emigration from Russia in 2022-23.**
 
-I used a panel survey that started from a nationally representative sample of Russian schoolchildren tested in TIMSS 2011 and PISA 2012 and followed them abroad to estimate the size of emigration from Russia after the invasion of Ukraine. About 831,000 adults left Russia in 2022-23 (95% confidence interval: 654,000 to 1,007,000). Emigrants had higher test scores at school, were more likely to have university degrees and professional occupations, and came disproportionately from Moscow and St Petersburg.
+I use survey data to estimate the size and characteristics of emigration from Russia in 2022-23. Following Russia's invasion of Ukraine, at least 800,000 Russian adults left the country. Emigration was positively selected: future emigrants scored higher on TIMSS and PISA tests when they were at school, more often went to the most prestigious universities and held professional occupations, many of them in the IT sector. The paper offers a novel way to estimate emigration size from a cohort probability sample combined with a convenience sample in destination countries and shows how machine learning can be applied in small and unbalanced samples with rare outcomes.
 
 Bessudnov, A. (2026). "Estimating the size and selectivity of emigration from Russia in 2022–2023". SocArXiv. [`[Working paper]`](https://doi.org/10.31235/osf.io/yvjf6_v1) [`[По-русски]`](filespubs/Bessudnov_emigration_ru.pdf)
 
@@ -34,7 +34,7 @@ Bessudnov, A. (2026). "Researching Russia with digital trace data". Communist an
 
 **3. Russian military fatalities in Ukraine.**
 
-We used the official Russian mortality statistics to estimate excess male mortality in 2022-23 due to the Russo-Ukrainian war. The number of Russian fatalities in 2022-23 was about 60,000: a very significant death toll but lower than sometimes reported in the media.
+We used official Russian mortality statistics to estimate, via excess male mortality, Russian fatalities in the Russo-Ukrainian war in 2022-23. Our estimate was about 60,000; updated figures published in 2026 show a much larger number.
 
 D.Kobak, A.Bessudnov, A.Ershov, T.Mikhailova, and A.Raksha. (2025). "War fatalities in Russia in 2022–2023 estimated via excess male mortality". Demography 62 (2): 335-347. [`[Open access]`](https://doi.org/10.1215/00703370-11862998)
 
