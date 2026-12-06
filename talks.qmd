@@ -2,10 +2,6 @@
 title: "Presentations"
 ---
 
-::: {.callout-note}
-This page only includes talks delivered since 2017.
-:::
-
 * "Emigration from Russia in 2022-23: Estimates and predictors from a nationally representative panel survey"
   - ECSR 2025 conference (Cologne, 4 September 2025); MPIDR symposium (Rostock, 1 July 2025)
   - [`[Slides]`](filestalks/ECSR_slides_2025.pdf)
